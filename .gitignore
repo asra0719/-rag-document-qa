@@ -1,0 +1,45 @@
+# Virtual Environment
+venv/
+env/
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Project specific
+data/*.pdf
+vectorstore/
+temp/
+.cache/
+
+# Keep empty folders
+!data/.gitkeep
+!vectorstore/.gitkeep
+!temp/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+rag_system.log
+
+# Streamlit
+.streamlit/secrets.toml
