@@ -25,7 +25,7 @@ class VectorStore:
                 allow_reset=True
             )
         )
-        
+        #dfghjk
         # Get or create collection
         try:
             self.collection = self.client.get_collection(name=collection_name)
@@ -142,7 +142,7 @@ def test_vector_store():
             "metadata": {"source": "test1.txt", "chunk_id": 0}
         },
         {
-            "text": "Machine learning is a subset of artificial intelligence",
+            "text": "Machine learning is a subset of artificial",
             "metadata": {"source": "test1.txt", "chunk_id": 1}
         },
         {
